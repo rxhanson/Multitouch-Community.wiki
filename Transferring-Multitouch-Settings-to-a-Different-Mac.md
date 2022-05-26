@@ -10,10 +10,6 @@ To remove a license from a Mac, for use on another Mac:
 
 Multitouch gestures and keyboard shortcut configurations are **automatically synchronized via iCloud**, although there are some minor parts of the configuration that do not automatically synchronize, like bash commands if you have those configured.
 
-If you do not wish to synchronize via iCloud, you can disable this functionality using a terminal command on your initial device:
-
-`defaults write com.brassmonkery.Multitouch iCloudOverride -bool true`
-
-Then copy over the plist that holds all of the Multitouch configuration to the new device. It's located at 
+There's a checkbox `Sync gesture config in iCloud` for this setting, and if you want to just transfer all of your settings without having the gestures synced, then you can uncheck that box and copy over the plist that holds all of the Multitouch configuration to the new device. It's located at 
 
 `~/Library/Preferences/com.brassmonkery.Multitouch.plist`
