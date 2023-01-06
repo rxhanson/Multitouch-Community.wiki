@@ -6,6 +6,12 @@ There's a checkbox `Sync gesture config in iCloud` for this setting, and if you 
 
 `~/Library/Preferences/com.brassmonkery.Multitouch.plist`
 
+Follow these steps on your new device:
+1. Make sure Multitouch is not running
+2. Put the desired plist in ~/Library/Preferences
+3. Run `defaults read com.brassmonkery.Multitouch.plist` in Terminal
+4. Open Multitouch
+
 ## Transferring your License
 
 Current licenses of Multitouch can be active on 3 Macs at a time.
